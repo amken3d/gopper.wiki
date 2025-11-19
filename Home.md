@@ -176,16 +176,3 @@ cp test/klipper-test.cfg ~/printer.cfg
 
 See [test/README.md](test/README.md) for detailed testing instructions and troubleshooting.
 
-## Contributing
-
-Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## Acknowledgments
-
-- [Klipper](https://github.com/Klipper3d/klipper) by Kevin O'Connor
-- [Anchor](https://github.com/Annex-Engineering/anchor) for inspiration on protocol implementation
-- The TinyGo community
-### This project is not endorsed or affiliated with Klipper, Anchor,  or TinyGo in any way. Please do not contact Klipper, Anchor, or TinyGo for support.
-## License
-
-MIT License - See [LICENSE](LICENSE) for details
